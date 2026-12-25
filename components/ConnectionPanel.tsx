@@ -56,7 +56,7 @@ export default function ConnectionPanel({
             onChange={(e) => setBaseUrl(e.target.value)}
             placeholder="https://your-kaggle-tunnel.example"
             disabled={connectionStatus === "connected"}
-            className="w-full rounded-md border border-border p-2 text-main-text focus:outline-none focus:ring-2 focus:ring-primary"
+            className="w-full rounded-md border border-border bg-background p-2 text-main-text placeholder:text-secondary-text/60 focus:outline-none focus:ring-2 focus:ring-primary"
           />
         </div>
         <div className="flex gap-2">

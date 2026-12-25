@@ -21,7 +21,7 @@ export default function PromptEditor({
       <textarea
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        className="w-full h-48 min-h-24 rounded-md border border-border p-3 resize-y text-main-text font-mono text-sm"
+        className="w-full h-48 min-h-24 rounded-md border border-border bg-background p-3 resize-y text-main-text placeholder:text-secondary-text/60 font-mono text-sm focus:outline-none focus:ring-2 focus:ring-primary"
         placeholder="Describe how you want the image edited. For example: 'Change the background to a sunset scene with mountains and a lake, make the person wear a red dress, add a vintage filter'..."
       />
       <div className="flex items-end justify-between gap-3">
