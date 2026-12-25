@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 
+import "./globals.css";
+
 export const metadata: Metadata = {
   title: "AI Image Editor — Studio",
   description: "Premium AI image-to-image editing studio.",
